@@ -1,0 +1,20 @@
+{
+  "umos": {
+    "type": "list",
+    "description": "允许发送的 UMO 白名单",
+    "hint": "白名单：每项一个 UMO（unified_msg_origin），例如 BOT1:FriendMessage:10001。只有命中白名单的 UMO 才会发送；留空 = 不限制，请求里给的任何 UMO 都放行。",
+    "items": {
+      "type": "string"
+    },
+    "default": []
+  },
+  "quiet_hours": {
+    "type": "list",
+    "description": "静默时段（不发送消息）",
+    "hint": "每行一个时段 HH:MM-HH:MM，支持跨午夜（如 23:00-07:30），可配多段，按宿主机本地时间。静默时段内接口返回 suppressed，不发送任何消息。留空 = 不静默。",
+    "items": {
+      "type": "string"
+    },
+    "default": []
+  }
+}

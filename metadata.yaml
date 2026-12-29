@@ -1,0 +1,13 @@
+name: astrbot_plugin_oncall
+display_name: "ONCALL"
+short_desc: "任意程序通过 HTTP 往指定 UMO 写一条消息。"
+desc: "不注入 LLM 工具。暴露 HTTP 接口给任意程序，按 UMO 白名单（留空=全通过）与静默时段控制，向指定 UMO 发送一条文本消息。"
+version: "1.0.0"
+author: Wolfycz
+repo: https://github.com/W-Wolfycz/astrbot_plugin_oncall
+tags:
+  - api
+  - http
+  - message
+  - proactive
+astrbot_version: ">=4.29,<5"
